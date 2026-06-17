@@ -1,0 +1,6 @@
+{
+  "name": "سفير - DzShip & Stock",
+  "description": "تطبيق تتبع المخزون والطلبات والسلع المرتجعة والربط مع شركات الشحن لسهولة الإدارة والتسليم",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
